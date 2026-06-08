@@ -16,7 +16,8 @@ export default function Image() {
           <div style={{ display: 'flex', gap: 24, marginTop: 16 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 16, color: '#a5b4fc' }}>
               <div style={{ width: 8, height: 8, borderRadius: 4, background: '#a5b4fc' }} />
-              FCA Regulated
+              {/* TODO(client): confirm FCA FRN */}
+              FCA FRN [TBC]
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 16, color: '#6ee7b7' }}>
               <div style={{ width: 8, height: 8, borderRadius: 4, background: '#6ee7b7' }} />

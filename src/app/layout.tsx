@@ -8,8 +8,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Travel Insurance UK - Clear Policies & Fast Claims | Wire Travel",
+  // TODO(client): confirm FCA FRN before restoring an FCA regulatory claim
   description:
-    "Get travel insurance that actually makes sense. Crystal-clear policies, 48-hour claims promise, specialist Hajj/Umrah cover. FCA regulated. Quote in 60 seconds.",
+    "Get travel insurance that actually makes sense. Crystal-clear policies, 48-hour claims promise, specialist Hajj/Umrah cover. Quote in 60 seconds.",
   keywords: [
     "travel insurance UK",
     "family travel insurance",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Travel Insurance UK - Clear Policies & Fast Claims | Wire Travel",
     description:
-      "Get travel insurance that actually makes sense. Crystal-clear policies, 48-hour claims promise, specialist Hajj/Umrah cover. FCA regulated. Quote in 60 seconds.",
+      "Get travel insurance that actually makes sense. Crystal-clear policies, 48-hour claims promise, specialist Hajj/Umrah cover. Quote in 60 seconds.",
     type: "website",
     locale: "en_GB",
     siteName: "Wire Travel",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Travel Insurance UK - Clear Policies & Fast Claims | Wire Travel",
     description:
-      "Get travel insurance that actually makes sense. Crystal-clear policies, 48-hour claims promise, specialist Hajj/Umrah cover. FCA regulated.",
+      "Get travel insurance that actually makes sense. Crystal-clear policies, 48-hour claims promise, specialist Hajj/Umrah cover.",
   },
   robots: {
     index: true,

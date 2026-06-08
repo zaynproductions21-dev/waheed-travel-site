@@ -62,22 +62,18 @@ const steps = [
     number: "03",
     title: "Travel with Confidence",
     description:
-      "Your policy is written in plain English with no hidden exclusions. You will know exactly what you are covered for before you leave. Our policy documents score 9.2 out of 10 for readability.",
+      "Your policy is written in plain English with no hidden exclusions. You will know exactly what you are covered for before you leave.",
   },
   {
     number: "04",
     title: "Claims Paid in 48 Hours",
     description:
-      "If something goes wrong, we process straightforward claims within 48 hours. Our average is actually 36 hours. 97% of claims are paid out. No chasing, no runaround, no fine-print surprises.",
+      "If something goes wrong, we process straightforward claims within 48 hours. Our average is actually 36 hours. No chasing, no runaround, no fine-print surprises.",
   },
 ];
 
 const metrics = [
-  { value: "\u00a331M+", label: "Claims Paid" },
-  { value: "97%", label: "Payout Rate" },
-  { value: "150,000+", label: "Travellers Protected" },
   { value: "48hrs", label: "Claims Promise" },
-  { value: "4.8/5", label: "Customer Rating" },
   { value: "195", label: "Countries Covered" },
 ];
 
@@ -102,10 +98,11 @@ const faqs = [
     answer:
       "Our family plans cover two adults and up to four dependent children under a single policy. Children are included at no extra cost. You get one policy document, one point of contact, and one simple claims process for the whole family.",
   },
+  // TODO(client): confirm FCA FRN and FSCS status before restoring regulatory detail
   {
     question: "Is Wire Travel regulated by the FCA?",
     answer:
-      "Yes. Wire Travel is a trading name of Zayn Productions Ltd (Company No. 16892199), which is authorised and regulated by the Financial Conduct Authority (FCA). This means your policy is backed by the Financial Services Compensation Scheme (FSCS).",
+      "Wire Travel is a trading name of Zayn Productions Ltd (Company No. 16892199). Our FCA Firm Reference Number (FRN) is to be confirmed, and details of our regulatory status and FSCS cover will be published here once confirmed.",
   },
 ];
 
@@ -129,8 +126,9 @@ export default function V3Page() {
             {/* Pill badge */}
             <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-5 py-2 mb-8">
               <span className="h-2 w-2 rounded-full bg-secondary animate-pulse" />
+              {/* TODO(client): confirm FCA FRN */}
               <span className="text-sm font-medium text-zinc-600">
-                FCA Regulated &bull; Trusted by 150,000+ Travellers
+                FCA FRN [to be confirmed]
               </span>
             </div>
 
@@ -174,10 +172,8 @@ export default function V3Page() {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-4">
               {[
-                "Trustpilot Rated Excellent",
-                "FCA Regulated",
-                "FSCS Protected",
-                "ABTA Partner",
+                // TODO(client): confirm FCA FRN and FSCS status before restoring those badges
+                "FCA FRN [to be confirmed]",
                 "24/7 Support",
               ].map((badge) => (
                 <span

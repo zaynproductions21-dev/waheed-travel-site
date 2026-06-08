@@ -137,9 +137,10 @@ export default function Footer() {
               &copy; {new Date().getFullYear()} Wire Travel. A trading name of
               Zayn Productions Ltd. Company No. 16892199. All rights reserved.
             </p>
+            {/* TODO(client): confirm FCA FRN before restoring this regulatory statement */}
             <p>
-              Zayn Productions Ltd is authorised and regulated by the Financial
-              Conduct Authority (FCA).
+              FCA FRN [to be confirmed]. Authorisation status pending client
+              confirmation.
             </p>
           </div>
         </div>
