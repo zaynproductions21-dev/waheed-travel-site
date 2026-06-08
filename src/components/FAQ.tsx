@@ -23,10 +23,11 @@ const faqs = [
     answer:
       "Our family plans cover two adults and up to four dependent children (under 18, or under 23 if in full-time education) under a single policy. Children are included at no extra cost. You get one policy document, one point of contact, and one simple claims process for the whole family. Family cover is available on all our trip types, including single trip, annual multi-trip, and Hajj/Umrah pilgrimages.",
   },
+  // TODO(client): confirm FCA FRN, FSCS status and Financial Ombudsman access before restoring regulatory detail
   {
     question: "Is Wire Travel regulated by the FCA?",
     answer:
-      "Yes. Wire Travel is a trading name of Zayn Productions Ltd (Company No. 16892199), which is authorised and regulated by the Financial Conduct Authority (FCA). This means your policy is backed by the Financial Services Compensation Scheme (FSCS) and you have access to the Financial Ombudsman Service if you are ever unhappy with our service. You can verify our FCA registration on the FCA Register.",
+      "Wire Travel is a trading name of Zayn Productions Ltd (Company No. 16892199). Our FCA Firm Reference Number (FRN) is to be confirmed, and full details of our regulatory status, FSCS cover and Financial Ombudsman Service access will be published here once confirmed.",
   },
 ];
 

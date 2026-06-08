@@ -5,8 +5,9 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left column - copy */}
           <div>
+            {/* TODO(client): confirm FCA FRN */}
             <p className="text-sm font-semibold uppercase tracking-wider text-primary mb-4">
-              FCA Regulated Travel Insurance
+              Travel Insurance &middot; FCA FRN [to be confirmed]
             </p>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-zinc-900 leading-tight">
               Travel Insurance That Actually{" "}
@@ -48,40 +49,9 @@ export default function Hero() {
                     clipRule="evenodd"
                   />
                 </svg>
+                {/* TODO(client): confirm FCA FRN */}
                 <span className="text-sm font-medium text-zinc-600">
-                  FCA Regulated
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <svg
-                  className="h-5 w-5 text-secondary"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    fillRule="evenodd"
-                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                    clipRule="evenodd"
-                  />
-                </svg>
-                <span className="text-sm font-medium text-zinc-600">
-                  4.8/5 Customer Rating
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <svg
-                  className="h-5 w-5 text-secondary"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    fillRule="evenodd"
-                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                    clipRule="evenodd"
-                  />
-                </svg>
-                <span className="text-sm font-medium text-zinc-600">
-                  97% Claims Paid
+                  FCA FRN [to be confirmed]
                 </span>
               </div>
             </div>
@@ -115,34 +85,6 @@ export default function Hero() {
                       </p>
                       <p className="text-sm text-zinc-500">
                         Average claims processing
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="rounded-xl bg-white p-6 shadow-lg">
-                  <div className="flex items-center gap-4">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-secondary/10">
-                      <svg
-                        className="h-6 w-6 text-secondary"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={2}
-                          d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
-                        />
-                      </svg>
-                    </div>
-                    <div>
-                      <p className="text-2xl font-bold text-zinc-900">
-                        150,000+
-                      </p>
-                      <p className="text-sm text-zinc-500">
-                        Travellers covered this year
                       </p>
                     </div>
                   </div>

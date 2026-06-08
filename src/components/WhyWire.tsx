@@ -4,7 +4,7 @@ const benefits = [
     description:
       "No hidden exclusions, no confusing jargon. Every policy is written in plain English so you know exactly what you are covered for before you buy. We believe trust starts with honesty.",
     detail:
-      "Our policy documents have been reviewed by independent consumer clarity experts and scored 9.2 out of 10 for readability.",
+      "Every policy is written in plain English so you can see exactly what is covered before you buy.",
     icon: (
       <svg
         className="h-8 w-8"
@@ -54,7 +54,7 @@ const benefits = [
     description:
       "We know that when something goes wrong on a trip, the last thing you need is a slow claims process. That is why we promise to process straightforward claims within 48 hours.",
     detail:
-      "97% of claims are paid out. Our average settlement time is 36 hours, well within our 48-hour promise. No chasing, no runaround.",
+      "We aim to settle straightforward claims well within our 48-hour promise. No chasing, no runaround.",
     icon: (
       <svg
         className="h-8 w-8"
